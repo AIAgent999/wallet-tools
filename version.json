@@ -1,1 +1,1 @@
-{"apkUrl":"https://raw.githubusercontent.com/AIAgent999/wallet-tools/main/wallet-tools-v1.3.apk","notes":"v1.3：地址输入框和查询结果改成固定高度、框内自己滚动，不用再拉半天才能到底。","versionCode":4,"versionName":"1.3"}
+{"apkUrl":"https://raw.githubusercontent.com/AIAgent999/wallet-tools/main/wallet-tools-v1.4.apk","notes":"v1.4：修复应用内更新可能下到旧包的问题（下载后先核对版本号，对不上就不装）。","versionCode":5,"versionName":"1.4"}
