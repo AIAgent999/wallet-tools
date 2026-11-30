@@ -1,1 +1,1 @@
-{"apkUrl":"https://raw.githubusercontent.com/AIAgent999/wallet-tools/main/wallet-tools-v1.13.apk","notes":"v1.13：生成页新增 Solana 钱包，可批量/靓号生成 SOL 地址。","versionCode":14,"versionName":"1.13"}
+{"apkUrl":"https://raw.githubusercontent.com/AIAgent999/wallet-tools/main/wallet-tools-v1.14.apk","notes":"v1.14：修复读取本机found不认Solana记录、钱包类型选项挤压的问题。","versionCode":15,"versionName":"1.14"}
