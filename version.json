@@ -1,1 +1,1 @@
-{"apkUrl":"https://raw.githubusercontent.com/AIAgent999/wallet-tools/main/wallet-tools-v1.20.apk","notes":"v1.20：BTC 查余额提速（批量查询）；生成记录改为最新在前。","versionCode":21,"versionName":"1.20"}
+{"apkUrl":"https://raw.githubusercontent.com/AIAgent999/wallet-tools/main/wallet-tools-v1.21.apk","notes":"v1.21：切到查余额页时，已查完且无余额的地址自动清除并换上新 found。","versionCode":22,"versionName":"1.21"}
